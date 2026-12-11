@@ -1,6 +1,6 @@
 #  Olá, sou Victor Rocha,
 
-Formado Análise e Desenvolvimento de Sistemas, apaixonado por tecnologia e programação. Atualmente, estou focando meus estudos no desenvolvimento Web, tanto no Front End quanto no Back End. Busco aprender e aprimorar minhas habilidades para construir soluções inovadoras e funcionais.
+Formado Análise e Desenvolvimento de Sistemas, apaixonado por tecnologia e programação. Atualmente, estou focando meus estudos no desenvolvimento front end no WebDesign. Busco aprender e aprimorar minhas habilidades para construir soluções inovadoras, funcionais e com latouts pensados na experiência do Usuário.
 <br>
 
 <br>
@@ -37,15 +37,12 @@ Formado Análise e Desenvolvimento de Sistemas, apaixonado por tecnologia e prog
 ## Principais Projetos
 
 - [Portifólio Web](https://github.com/victor-rocha1/portifolio-victor2)
+- [Slide Maker](https://github.com/victor-rocha1/automacao-slides)
+- [JARVIS](https://github.com/victor-rocha1/jarvis)
 - [Cadastro com PHP - Laravel](https://github.com/victor-rocha1/cadastro_laravel)
 - [OneBitFlix](https://github.com/victor-rocha1/onebitflix)
 - [Jogo de Damas - Projeto de Extensão Acadêmico](https://github.com/victor-rocha1/jogo-de-damas)
 - [Validador de Email e Senha](https://github.com/victor-rocha1/Validador-de-Email-e-Senha)
-
-## Objetivos futuros
-
-- Estou comprometido em expandir meu conhecimento em desenvolvimento de software, colaborar em projetos interessantes e me tornar um desenvolvedor mais completo e versátil.
-- Sinta-se à vontade para explorar meus repositórios e entre em contato caso queira colaborar ou trocar experiências!
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/victor-rocha1/victor-rocha1/output/snake-dark.svg">
