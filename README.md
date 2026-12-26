@@ -37,10 +37,9 @@ Formado Análise e Desenvolvimento de Sistemas, apaixonado por tecnologia e prog
 ## Principais Projetos
 
 - [Portifólio Web](https://github.com/victor-rocha1/portifolio-victor2)
+- [VR Finanças](https://github.com/victor-rocha1/gestao-financeira)
 - [Slide Maker](https://github.com/victor-rocha1/automacao-slides)
 - [JARVIS](https://github.com/victor-rocha1/jarvis)
-- [Cadastro com PHP - Laravel](https://github.com/victor-rocha1/cadastro_laravel)
-- [OneBitFlix](https://github.com/victor-rocha1/onebitflix)
 - [Jogo de Damas - Projeto de Extensão Acadêmico](https://github.com/victor-rocha1/jogo-de-damas)
 - [Validador de Email e Senha](https://github.com/victor-rocha1/Validador-de-Email-e-Senha)
 
